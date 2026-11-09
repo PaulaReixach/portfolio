@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Paula Reixach</title>
+<meta name="robots" content="noindex" />
+<script>
+  // Las direcciones del portfolio anterior (/projects/<nombre>) llevan a la página nueva del proyecto.
+  (function () {
+    var m = location.pathname.match(/\/projects\/([^/?#]+)/i);
+    var known = { melia: 1, pawsupport: 1, elasticadoptions: 1 };
+    var slug = m && m[1].toLowerCase();
+    location.replace(slug && known[slug] ? "/proyecto.html?p=" + slug : "/");
+  })();
+</script>
+</head>
+<body>
+<p><a href="/">Ir a la página principal</a></p>
+</body>
+</html>
