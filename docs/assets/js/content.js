@@ -19,11 +19,12 @@ window.CONTENT = {
     email: "paula.reixachbon@gmail.com",
     linkedin: "https://www.linkedin.com/in/paulareixach/",
     github: "https://github.com/PaulaReixach",
-    // CV por idioma. Si falta uno, se ofrece el otro.
-    // TODO: subir un CV actualizado con enfoque backend (y versión EN).
+    // CV por idioma: con la web en inglés se descarga "en", en español "es".
+    // Si uno vale null, se ofrece el otro.
+    // TODO: subir el PDF en inglés a assets/cv/Paula-Reixach-CV-EN.pdf y activarlo abajo.
     cv: {
       es: "assets/cv/Paula-Reixach-CV-ES.pdf",
-      en: null,
+      en: null, // cuando subas el PDF en inglés, cambia null por "assets/cv/Paula-Reixach-CV-EN.pdf"
     },
   },
 
@@ -81,9 +82,8 @@ window.CONTENT = {
     journey: [
       { icon: "server", now: true, years: { es: "2024 – hoy", en: "2024 – now" }, title: { es: "Backend Developer en Accenture", en: "Backend Developer at Accenture" }, text: { es: "Cliente: Meliá Hotels International", en: "Client: Meliá Hotels International" } },
       { icon: "briefcase", years: "2024", title: { es: "Desarrolladora ServiceNow en TeamNow", en: "ServiceNow Developer at TeamNow" }, text: { es: "Certificaciones ServiceNow CSA e ITSM", en: "ServiceNow CSA and ITSM certifications" } },
-      { icon: "briefcase", years: "2023", title: { es: "Prácticas en DXC Technology", en: "Internship at DXC Technology" }, text: { es: "Análisis y corrección de datos con SQL y Java", en: "Data analysis and fixes with SQL and Java" } },
+      { icon: "briefcase", years: "2023", title: { es: "Prácticas en DXC Technology", en: "Internship at DXC Technology" }, text: { es: "Desarrollo web con Angular y consultas a PostgreSQL", en: "Web development with Angular and PostgreSQL queries" } },
       { icon: "cap", years: "2020 – 2024", title: { es: "Grado en Ingeniería Informática", en: "BSc in Computer Engineering" }, text: "Universitat de Girona" },
-      { icon: "heart", years: "2018 – 2020", title: { es: "CFGS Educación Infantil", en: "Early Childhood Education (HND)" }, text: "IES Vallvera, Salt" },
     ],
     facts: [
       { label: { es: "Experiencia", en: "Experience" }, value: { es: "3 años", en: "3 years" } },
@@ -101,15 +101,17 @@ window.CONTENT = {
       client: "Meliá Hotels International",
       start: "2024-11",
       end: null,
-      // TODO: revisar y, si puedes, añadir algún dato concreto (volumen, mejora, etc.)
       points: [
         { es: "Desarrollo y mantenimiento de servicios backend con Java 17 y Spring Boot.", en: "Development and maintenance of backend services with Java 17 and Spring Boot." },
         { es: "Integración entre sistemas mediante eventos con Apache Kafka.", en: "Event-driven integration between systems with Apache Kafka." },
         { es: "Diseño y consumo de APIs REST y GraphQL.", en: "Design and consumption of REST and GraphQL APIs." },
         { es: "Tests unitarios con JUnit y Mockito; entrega continua con Docker y pipelines CI/CD.", en: "Unit testing with JUnit and Mockito; continuous delivery with Docker and CI/CD pipelines." },
-        { es: "Integración de contenidos con Magnolia CMS.", en: "Content integration with Magnolia CMS." },
+        { es: "Gestión de contenido multilingüe y regional con Magnolia CMS y JCR.", en: "Multilingual and regional content management with Magnolia CMS and JCR." },
+        { es: "Gestión de caché e invalidación de contenidos mediante eventos Kafka.", en: "Cache management and content invalidation driven by Kafka events." },
+        // TODO (Paula): añade aquí 1-2 datos concretos, sin inventar: nº de servicios, mercados/idiomas, mejoras logradas.
+        // Ejemplo de formato: { es: "Mantengo N servicios ... en X idiomas.", en: "I maintain N services ... in X languages." },
       ],
-      tech: ["Java 17", "Spring Boot", "Kafka", "REST", "GraphQL", "JUnit", "Mockito", "Docker", "CI/CD"],
+      tech: ["Java 17", "Spring Boot", "Kafka", "REST", "GraphQL", "Magnolia CMS", "JCR", "JUnit", "Mockito", "Docker", "CI/CD"],
     },
     {
       role: "ServiceNow Developer",
@@ -131,11 +133,11 @@ window.CONTENT = {
       start: "2023-06",
       end: "2023-08",
       points: [
-        { es: "Resolución de incidencias de clientes con SQL y Java.", en: "Resolved customer incidents using SQL and Java." },
-        { es: "Diagnóstico y corrección de problemas en bases de datos, asegurando la coherencia y calidad de los datos.", en: "Diagnosed and fixed database issues, ensuring data consistency and quality." },
-        { es: "Trabajo con PostgreSQL, SQL*Plus, Docker y Angular en un proyecto real.", en: "Worked with PostgreSQL, SQL*Plus, Docker and Angular on a real project." },
+        { es: "Desarrollo de funcionalidades web con Angular y JavaScript.", en: "Developed web features with Angular and JavaScript." },
+        { es: "Consultas a bases de datos con PostgreSQL y SQL*Plus.", en: "Wrote database queries with PostgreSQL and SQL*Plus." },
+        { es: "Corrección de incidencias, pruebas y documentación.", en: "Fixed issues, tested and documented the work." },
       ],
-      tech: ["Java", "SQL", "PostgreSQL", "Docker"],
+      tech: ["Angular", "JavaScript", "PostgreSQL", "SQL*Plus"],
     },
   ],
 
@@ -195,19 +197,26 @@ window.CONTENT = {
           es: "Los servicios, escritos en Java 17 con Spring Boot, exponen datos a la web y a las apps mediante APIs REST y GraphQL, y se mantienen sincronizados con otros sistemas a través de eventos en Apache Kafka.",
           en: "The services, written in Java 17 with Spring Boot, expose data to web and apps through REST and GraphQL APIs and stay in sync with other systems through Apache Kafka events.",
         },
+        {
+          es: "También trabajo en la gestión de contenido multilingüe y regional con Magnolia CMS y JCR, y en la caché de esos contenidos, que se invalida mediante eventos Kafka cuando cambian.",
+          en: "I also work on multilingual and regional content management with Magnolia CMS and JCR, and on caching that content, which is invalidated through Kafka events whenever it changes.",
+        },
+        // TODO (Paula): añade aquí 1-2 datos concretos, sin inventar: nº de servicios, mercados/idiomas, mejoras logradas.
       ],
       featuresTitle: "tasks",
       features: [
         { es: "Desarrollo y mantenimiento de servicios backend con Java 17 y Spring Boot", en: "Development and maintenance of backend services with Java 17 and Spring Boot" },
         { es: "Diseño y consumo de APIs REST y GraphQL", en: "Design and consumption of REST and GraphQL APIs" },
         { es: "Integración entre sistemas mediante eventos con Apache Kafka", en: "Event-driven integration between systems with Apache Kafka" },
+        { es: "Gestión de contenido multilingüe y regional con Magnolia CMS y JCR", en: "Multilingual and regional content management with Magnolia CMS and JCR" },
+        { es: "Gestión de caché e invalidación de contenidos mediante eventos Kafka", en: "Cache management and content invalidation driven by Kafka events" },
         { es: "Tests unitarios con JUnit y Mockito", en: "Unit testing with JUnit and Mockito" },
         { es: "Entrega continua con Docker y pipelines CI/CD", en: "Continuous delivery with Docker and CI/CD pipelines" },
       ],
       results: [],
       challenges: [],
       gallery: [],
-      tech: ["Java 17", "Spring Boot", "Kafka", "GraphQL", "JUnit", "Docker"],
+      tech: ["Java 17", "Spring Boot", "Kafka", "GraphQL", "Magnolia CMS", "JCR", "JUnit", "Docker"],
       repo: null,
       demo: null,
       note: { es: "Código privado del cliente", en: "Client's private code" },
@@ -351,7 +360,7 @@ window.CONTENT = {
     { code: "DB", group: { es: "Datos", en: "Data" }, items: ["PostgreSQL", "MySQL", "Oracle (SQL*Plus)", "Elasticsearch", "SQL", "PL/SQL"] },
     { code: "QA", group: { es: "Calidad", en: "Quality" }, items: ["JUnit", "Mockito"] },
     { code: "OPS", group: { es: "Infraestructura", en: "Infrastructure" }, items: ["Docker", "CI/CD", "Git"] },
-    { code: "+", group: { es: "Otros", en: "Other" }, items: ["JavaScript", "Angular", "Magnolia CMS", "ServiceNow (CSA, ITSM)"] },
+    { code: "+", group: { es: "Otros", en: "Other" }, items: ["JavaScript", "Angular", "Magnolia CMS", "JCR", "ServiceNow (CSA, ITSM)"] },
   ],
 
   /* ---------- Textos de la interfaz ---------- */

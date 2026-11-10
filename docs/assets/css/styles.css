@@ -431,7 +431,10 @@ svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; s
 .layers-note { max-width: 1000px; margin: 22px auto 0; text-align: center; font-size: .9rem; color: var(--faint); }
 .logo { width: 24px; height: 24px; flex: none; transition: transform .2s ease; }
 :root[data-theme="dark"] .logo.is-mono { filter: invert(1) brightness(1.6); }
-.logo-ph { display: grid; place-items: center; width: 24px; height: 24px; flex: none; border-radius: 7px; background: var(--primary-soft); color: var(--primary); font-size: .74rem; font-weight: 800; }
+.logo-ph { display: grid; place-items: center; width: 24px; height: 24px; flex: none; border-radius: 7px; background: var(--primary-soft); color: var(--primary); font-size: .74rem; font-weight: 800; transition: transform .2s ease; }
+.logo-ph.is-icon { border-radius: 28%; background: linear-gradient(150deg, color-mix(in srgb, var(--primary) 16%, transparent), color-mix(in srgb, var(--primary-2) 10%, transparent)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primary) 18%, transparent); }
+.logo-ph.is-icon svg { width: 68%; height: 68%; stroke-width: 1.9; }
+.layer-items li:hover .logo-ph, .chips li:hover .logo-ph, .xp-stack li:hover .logo-ph { transform: scale(1.12) rotate(-4deg); }
 
 /* formación */
 .edu-grid { display: grid; gap: 18px; max-width: 980px; margin: 0 auto; }

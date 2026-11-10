@@ -45,9 +45,24 @@
     "node.js": "nodejs/nodejs-original", "angular": "angular/angular-original", "javascript": "javascript/javascript-original",
     "firebase": "firebase/firebase-original", "figma": "figma/figma-original",
   };
+  /* Tecnologías sin logo oficial en devicon: icono propio dibujado con el mismo trazo,
+     dentro de una insignia de color, para que todas se vean igual de cuidadas. */
+  var TECH_ICONS = {
+    "rest": '<path d="M4 8h13m0 0-3.5-3.5M17 8l-3.5 3.5M20 16H7m0 0 3.5-3.5M7 16l3.5 3.5"/>',
+    "mockito": '<path d="M9 3h6M10 3v6.5L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-8.5V3"/><path d="M7.5 14.5h9"/>',
+    "sql": '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
+    "pl/sql": '<ellipse cx="10" cy="6" rx="6" ry="2.6"/><path d="M4 6v11c0 1.4 2.7 2.6 6 2.6M16 6v4.5M4 11.5c0 1.4 2.7 2.6 6 2.6"/><path d="m16.5 14-2.5 2.5 2.5 2.5M19.5 14l2.5 2.5-2.5 2.5"/>',
+    "sql*plus": '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m7 9 3 3-3 3M12.5 15H17"/>',
+    "magnolia cms": '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11M12.5 13H17M12.5 16.5H15.5"/>',
+    "jcr": '<circle cx="12" cy="5" r="2.2"/><circle cx="6" cy="18.5" r="2.2"/><circle cx="12" cy="18.5" r="2.2"/><circle cx="18" cy="18.5" r="2.2"/><path d="M12 7.2v9.1M12 11.5H6v4.8M12 11.5h6v4.8"/>',
+    "servicenow": '<path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2.5a2.5 2.5 0 0 0 0 5V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5a2.5 2.5 0 0 0 0-5z"/><path d="m9.5 12 2 2 3.5-3.5"/>',
+    "flow designer": '<rect x="3" y="4" width="6" height="5" rx="1.5"/><rect x="15" y="15" width="6" height="5" rx="1.5"/><path d="M6 9v3.5a2 2 0 0 0 2 2h7M12.5 12l2.5 2.5-2.5 2.5"/>',
+  };
+  TECH_ICONS["servicenow (csa, itsm)"] = TECH_ICONS.servicenow;
   function logo(name) {
     var key = String(name).toLowerCase().replace(/\s+\d+$/, "");
     var v = LOGOS[key];
+    if (!v && TECH_ICONS[key]) return '<span class="logo-ph is-icon" aria-hidden="true"><svg viewBox="0 0 24 24">' + TECH_ICONS[key] + "</svg></span>";
     if (!v) return '<span class="logo-ph" aria-hidden="true">' + esc(String(name).charAt(0)) + "</span>";
     var parts = v.split("|");
     return '<img class="logo' + (parts[1] ? " is-mono" : "") + '" src="' + DEVICON + parts[0] + '.svg" alt="" width="24" height="24" loading="lazy" />';
