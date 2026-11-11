@@ -21,10 +21,9 @@ window.CONTENT = {
     github: "https://github.com/PaulaReixach",
     // CV por idioma: con la web en inglés se descarga "en", en español "es".
     // Si uno vale null, se ofrece el otro.
-    // TODO: subir el PDF en inglés a assets/cv/Paula-Reixach-CV-EN.pdf y activarlo abajo.
     cv: {
       es: "assets/cv/Paula-Reixach-CV-ES.pdf",
-      en: null, // cuando subas el PDF en inglés, cambia null por "assets/cv/Paula-Reixach-CV-EN.pdf"
+      en: "assets/cv/Paula-Reixach-CV-EN.pdf",
     },
   },
 
