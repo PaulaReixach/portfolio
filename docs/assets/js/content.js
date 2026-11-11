@@ -61,8 +61,8 @@ window.CONTENT = {
     // El primer párrafo se muestra grande; mejor que sean cortos.
     paragraphs: [
       {
-        es: "Ingeniera backend con foco en calidad: desarrollo servicios con Java y Spring Boot.",
-        en: "Backend engineer focused on quality, building services with Java and Spring Boot.",
+        es: "Ingeniera informática especializada en backend, con foco en calidad: desarrollo servicios con Java y Spring Boot.",
+        en: "Computer engineer specialising in backend, focused on quality, building services with Java and Spring Boot.",
       },
       {
         es: "Me especializo en APIs REST y GraphQL y en arquitectura orientada a eventos con Apache Kafka. Actualmente formo parte del equipo de Accenture para Meliá Hotels International.",
